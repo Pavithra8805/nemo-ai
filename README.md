@@ -10,6 +10,15 @@ it into a live dashboard plus an AI companion you can chat with — all running
 
 ---
 
+## Demo & download
+
+- **Demo video** — [watch on Google Drive](https://drive.google.com/file/d/17dyYobb-3ntnWt2sMRP-ea9NOGUkC3Bq/view?usp=sharing)
+- **APK (Android)** — [download on Google Drive](https://drive.google.com/file/d/1zSKyqHvYK84z5HZ4WtVqC-jPT5430w5q/view?usp=sharing)
+
+To install the APK, copy it to an Android phone and allow "install from unknown sources".
+
+---
+
 ## Highlights
 
 - **Delightful opening** — animated Nemo mascot intro (`nemo_character.png`, `nemo_wave.png`) with a breathing/wave animation.
